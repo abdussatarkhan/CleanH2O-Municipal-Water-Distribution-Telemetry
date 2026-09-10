@@ -1,0 +1,6 @@
+entity_type,total_records,mean_acoustic_noise_db,p95_leak_probability,anomaly_count
+Ductile Iron Main 400mm,234,54.04,103.36,23
+HDPE Transmission 250mm,248,53.51,109.69,19
+Cast Iron Trunk 600mm,231,52.13,102.59,30
+PVC Distribution 150mm,242,49.86,101.98,23
+Prestressed Concrete 800mm,245,51.4,103.2,21
