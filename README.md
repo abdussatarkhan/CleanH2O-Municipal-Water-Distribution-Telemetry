@@ -4,7 +4,7 @@
 [![Master Portfolio](https://img.shields.io/badge/Portfolio-60%2B%20Enterprise%20Projects-0e75b6?style=flat-square&logo=github)](https://github.com/abdussatarkhan/abdussatarkhan)
 [![Author: Abdussatar](https://img.shields.io/badge/Author-Abdussatar-24292e?style=flat-square&logo=github)](https://github.com/abdussatarkhan)
 [![Python Version](https://img.shields.io/badge/Python-3.9%2B-blue?style=flat-square&logo=python)](https://python.org)
-[![CI Status](https://img.shields.io/badge/CI%2FCD-Passing-success?style=flat-square&logo=githubactions)](https://github.com/abdussatarkhan/CleanH2O-Municipal-Water-Distribution-Telemetry/actions)
+[![CI Pipeline](https://github.com/abdussatarkhan/CleanH2O-Municipal-Water-Distribution-Telemetry/actions/workflows/ci.yml/badge.svg)](https://github.com/abdussatarkhan/CleanH2O-Municipal-Water-Distribution-Telemetry/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 
 > **Executive Scope**: Municipal hydrophone acoustic leak detection, pressure transient analysis, and non-revenue water (NRW) reduction.  
